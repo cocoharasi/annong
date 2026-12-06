@@ -370,5 +370,6 @@ window.ANNNONG_POSTS.push({
     "웹 분석"
   ],
   "type": "RESEARCH NOTE",
-  "body": "## 0. 환경구성\n\n```bash\nwhatweb --version\n```\n\n없으면 다운로드\n\n![0. 환경구성](4.%20WhatWeb/0.%20%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1.png)\n\n## 1. 웹 분석\n\n```bash\nwhatweb -v http://192.0.2.113:3001/\n```\n\n※ 공개용 글에서는 명령어의 내부 IP를 예시 IP로 변경함.\n\n![1. 웹 분석](4.%20WhatWeb/1.%20%EC%9B%B9%20%EB%B6%84%EC%84%9D.png)\n\n## 2. 실습 후 느낀 점\n\n웹 페이지를 더 자세하게 사람이 알아보기 편하게 설명해주는데\nnmap으로 포트를 찾고 웹페이지인게 확인 되었으면 whatweb으로 바로 분석하는게 좋을 듯"
+  "body": "## 0. 환경구성\n\n```bash\nwhatweb --version\n```\n\n없으면 다운로드\n\n![0. 환경구성](4.%20WhatWeb/0.%20%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1.png)\n\n## 1. 웹 분석\n\n```bash\nwhatweb -v http://192.0.2.113:3001/\n```\n\n※ 공개용 글에서는 명령어의 내부 IP를 예시 IP로 변경함.\n\n![1. 웹 분석](4.%20WhatWeb/1.%20%EC%9B%B9%20%EB%B6%84%EC%84%9D.png)\n\n## 2. 실습 후 느낀 점\n\n웹 페이지를 더 자세하게 사람이 알아보기 편하게 설명해주는데\nnmap으로 포트를 찾고 웹페이지인게 확인 되었으면 whatweb으로 바로 분석하는게 좋을 듯",
+  "publishedAt": "2026-12-06T07:47:36Z"
 });
